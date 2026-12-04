@@ -174,3 +174,17 @@ html[dir=ltr] .hero3 .h3-glow{inset:auto -80px -140px auto}
 .nm-vs{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:16px;padding:12px;background:var(--sheet)}
 .nm-vsa{display:flex;flex-direction:column;gap:8px}.nm-vs p{margin:0;max-width:78ch}.nm-vs .btn{align-self:flex-start}
 .nm-fc{margin-top:4px;font-size:.85rem}.nm-fc a{color:var(--accent);cursor:pointer;font-weight:600}
+
+/* لوحة القرآن الكريم الموحّدة: الإجراءات الجانبية داخل لوحة المصحف */
+.mh-acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.mh-act{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;border:1px solid #fdf6e330;background:#ffffff12;color:#fdf6e3;text-decoration:none;min-width:0}
+.mh-act:hover,.mh-act:focus-visible{background:#ffffff24;border-color:#e2b95e;outline:0}
+.mh-act svg{width:22px;height:22px;flex:none;fill:none;stroke:#e2b95e;stroke-width:1.7}
+.mh-act span{display:flex;flex-direction:column;min-width:0}
+.mh-act small{font-size:.74rem;opacity:.8}
+.mh-act b{font-size:.9rem;font-weight:700;overflow-wrap:anywhere;line-height:1.3}
+.mphome .wn-new{background:#ffffff14;border-color:#e2b95e88;color:#fdf6e3}
+.door-fam{margin-top:6px}
+.fam-t{display:flex;align-items:center;gap:8px;margin:14px 0 8px;font-size:1.08rem;color:var(--ink)}
+.fam-t small{font-size:.74rem;color:var(--muted);background:var(--bg-soft,rgba(127,127,127,.12));border-radius:99px;padding:1px 9px}
+@media (max-width:560px){.mh-act{padding:9px 10px}}

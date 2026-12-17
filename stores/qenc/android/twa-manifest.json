@@ -1,0 +1,46 @@
+{
+  "packageId": "org.quranencyclopedia.app",
+  "host": "quran-encyclopedia.github.io",
+  "name": "موسوعة القرآن الكريم",
+  "launcherName": "موسوعة القرآن الكريم",
+  "display": "standalone",
+  "themeColor": "#2a1a63",
+  "themeColorDark": "#170d3a",
+  "navigationColor": "#2a1a63",
+  "navigationColorDark": "#170d3a",
+  "navigationDividerColor": "#2a1a63",
+  "navigationDividerColorDark": "#170d3a",
+  "backgroundColor": "#f6f3fb",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://quran-encyclopedia.github.io/icons/icon-512.png",
+  "maskableIconUrl": "https://quran-encyclopedia.github.io/icons/maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "(kept privately by the owner, not in this repository)",
+    "alias": "qenc-upload"
+  },
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://quran-encyclopedia.github.io/",
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "displayOverride": [],
+  "appVersionName": "1.0.0"
+}
